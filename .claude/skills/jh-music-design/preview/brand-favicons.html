@@ -1,0 +1,44 @@
+<!-- @dsCard group="Brand" subtitle="Full mark vs dragon-head — per-app favicon set" width="700" height="440" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<style>
+  .sec { margin-bottom: 22px; }
+  .sec-h { display: flex; align-items: baseline; gap: 10px; margin-bottom: 14px; }
+  .sec-h .t { font-family: var(--font-display); font-size: 1.05rem; letter-spacing: 1.2px; text-transform: uppercase; color: var(--white); }
+  .sec-h .d { font-family: var(--font-body); font-weight: 300; font-size: .76rem; color: var(--muted); }
+  .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .fav { display: flex; flex-direction: column; gap: 9px; align-items: flex-start; }
+  .big { width: 64px; height: 64px; border-radius: 22%; display: block; box-shadow: 0 4px 16px rgba(0,0,0,.5); }
+  .name { font-family: var(--font-display); font-size: .82rem; letter-spacing: 1px; text-transform: uppercase; color: var(--white); }
+  .tab { display: flex; align-items: center; gap: 7px; background: var(--surface); border: 1px solid var(--border); border-radius: 7px 7px 0 0; padding: 5px 8px; width: 100%; }
+  .tab img { width: 16px; height: 16px; display: block; flex: none; image-rendering: auto; }
+  .tab span { font-family: var(--font-body); font-size: .64rem; color: var(--text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .foot .cap { line-height: 1.5; }
+</style>
+</head>
+<body>
+  <div class="sec">
+    <div class="sec-h"><span class="t">Full mark</span><span class="d">crisp to ~32px · best for app icons, PWA, bookmarks</span></div>
+    <div class="grid">
+      <div class="fav"><img class="big" src="../assets/favicon/classic-256.png" alt=""><div class="name">Classic</div><div class="tab"><img src="../assets/favicon/classic-16.png" alt=""><span>Lyriikka-transkriboija</span></div></div>
+      <div class="fav"><img class="big" src="../assets/favicon/inverted-256.png" alt=""><div class="name">Inverted</div><div class="tab"><img src="../assets/favicon/inverted-16.png" alt=""><span>JH Studio Tool</span></div></div>
+      <div class="fav"><img class="big" src="../assets/favicon/mono-256.png" alt=""><div class="name">Mono</div><div class="tab"><img src="../assets/favicon/mono-16.png" alt=""><span>JH Utility</span></div></div>
+      <div class="fav"><img class="big" src="../assets/favicon/amber-256.png" alt=""><div class="name">Amber</div><div class="tab"><img src="../assets/favicon/amber-16.png" alt=""><span>JH Live</span></div></div>
+    </div>
+  </div>
+  <div class="sec">
+    <div class="sec-h"><span class="t">Dragon head · compact</span><span class="d">stays legible down to 16px · best for browser-tab favicons</span></div>
+    <div class="grid">
+      <div class="fav"><img class="big" src="../assets/favicon/classic-head-256.png" alt=""><div class="name">Classic</div><div class="tab"><img src="../assets/favicon/classic-head-16.png" alt=""><span>Lyriikka-transkriboija</span></div></div>
+      <div class="fav"><img class="big" src="../assets/favicon/inverted-head-256.png" alt=""><div class="name">Inverted</div><div class="tab"><img src="../assets/favicon/inverted-head-16.png" alt=""><span>JH Studio Tool</span></div></div>
+      <div class="fav"><img class="big" src="../assets/favicon/mono-head-256.png" alt=""><div class="name">Mono</div><div class="tab"><img src="../assets/favicon/mono-head-16.png" alt=""><span>JH Utility</span></div></div>
+      <div class="fav"><img class="big" src="../assets/favicon/amber-head-256.png" alt=""><div class="name">Amber</div><div class="tab"><img src="../assets/favicon/amber-head-16.png" alt=""><span>JH Live</span></div></div>
+    </div>
+  </div>
+  <div class="foot"><p class="cap">Same mark, recoloured within the brand — <b>no new hues</b>. Use a different variant per app. 256/48/32/16px PNG masters in <b>assets/favicon/</b> (<b>-head</b> suffix for the compact set).</p></div>
+</body>
+</html>

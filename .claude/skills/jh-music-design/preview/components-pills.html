@@ -1,0 +1,23 @@
+<!-- @dsCard group="Components" subtitle="Version & category pills" width="700" height="160" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<style>
+  .version-pill { font-family: var(--font-mono); font-weight: 500; font-size: .62rem; color: var(--gold); background: var(--gold-dk); border: 1px solid var(--gold-d); border-radius: var(--r-pill); padding: 2px 8px; letter-spacing: .5px; }
+  .status-pill { font-family: var(--font-mono); font-size: .72rem; padding: 4px 10px; border-radius: var(--r-pill); }
+  .s-ready { background: var(--surface); color: var(--muted); border: 1px solid var(--border); }
+  .s-play { background: rgba(76,175,130,.15); color: var(--success); border: 1px solid var(--success); }
+  .s-pause { background: rgba(215,92,10,.15); color: var(--gold); border: 1px solid var(--gold-d); }
+  .src-btn { padding: 9px 12px; background: var(--surface); border: 1px solid var(--border2); border-radius: var(--r2); color: var(--text); font-family: var(--font-body); font-size: .85rem; }
+  .src-btn.chord { border-left: 3px solid var(--gold-d); }
+</style>
+</head>
+<body>
+  <div class="row"><span class="version-pill">versio 2.0</span><span class="version-pill">v1.0</span><span class="cap">version pill — mono on dark-orange</span></div>
+  <div class="row" style="margin-top:14px"><span class="status-pill s-ready">VALMIS</span><span class="status-pill s-play">SOITTAA</span><span class="status-pill s-pause">PAUSELLA</span></div>
+  <div class="row" style="margin-top:14px"><span class="src-btn">lyrics.fi</span><span class="src-btn chord">Ultimate Guitar</span><span class="cap">source chip · 🎸 chord variant = left bar</span></div>
+</body>
+</html>

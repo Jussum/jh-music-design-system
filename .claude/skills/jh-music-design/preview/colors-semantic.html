@@ -1,0 +1,26 @@
+<!-- @dsCard group="Colors" subtitle="Functional status colors" width="700" height="180" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<style>
+  .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+  .sw { border-radius: var(--r2); overflow: hidden; border: 1px solid var(--border); }
+  .chip { height: 60px; }
+  .meta { padding: 8px 10px; background: var(--surface); border-top: 1px solid var(--border); }
+  .name { font-family: var(--font-display); font-size: 14px; letter-spacing: .8px; color: var(--white); text-transform: uppercase; }
+  .hex { font-family: var(--font-mono); font-size: 10px; color: var(--muted); margin-top: 2px; }
+</style>
+</head>
+<body>
+  <div class="grid">
+    <div class="sw"><div class="chip" style="background:#4caf82"></div><div class="meta"><div class="name">success</div><div class="hex">#4caf82</div></div></div>
+    <div class="sw"><div class="chip" style="background:#e05050"></div><div class="meta"><div class="name">danger</div><div class="hex">#e05050</div></div></div>
+    <div class="sw"><div class="chip" style="background:#c0392b"></div><div class="meta"><div class="name">red-br</div><div class="hex">#c0392b · rec</div></div></div>
+    <div class="sw"><div class="chip" style="background:#8b1a1a"></div><div class="meta"><div class="name">red</div><div class="hex">#8b1a1a</div></div></div>
+  </div>
+  <p class="cap" style="margin-top:14px">Status only — kept muted so the orange accent always leads. <b>red-br</b> drives the recording button &amp; pulse dot.</p>
+</body>
+</html>

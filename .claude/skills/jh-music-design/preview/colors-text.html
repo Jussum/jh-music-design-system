@@ -1,0 +1,24 @@
+<!-- @dsCard group="Colors" subtitle="Text foreground steps" width="700" height="180" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<style>
+  .stack { display: flex; flex-direction: column; gap: 14px; }
+  .line { display: flex; align-items: baseline; gap: 16px; }
+  .samp { font-family: var(--font-body); font-size: 22px; font-weight: 400; flex: 1; }
+  .tag { font-family: var(--font-mono); font-size: 11px; color: var(--muted); width: 150px; }
+  .tag b { color: var(--text); font-weight: 500; }
+</style>
+</head>
+<body>
+  <div class="stack">
+    <div class="line"><span class="samp" style="color:#f0ede8">Headings &amp; emphasis</span><span class="tag"><b>white</b> #f0ede8</span></div>
+    <div class="line"><span class="samp" style="color:#c4c1b8">Body copy and UI text</span><span class="tag"><b>text</b> #c4c1b8</span></div>
+    <div class="line"><span class="samp" style="color:#6e6c65">Labels, captions, footnotes</span><span class="tag"><b>muted</b> #6e6c65</span></div>
+    <div class="line"><span class="samp" style="color:#D75C0A">Accent &amp; active state</span><span class="tag"><b>gold</b> #D75C0A</span></div>
+  </div>
+</body>
+</html>

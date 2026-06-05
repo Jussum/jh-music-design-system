@@ -1,0 +1,26 @@
+<!-- @dsCard group="Colors" subtitle="Warm-black surface ramp" width="700" height="180" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<style>
+  .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+  .sw { border-radius: var(--r2); overflow: hidden; border: 1px solid var(--border); }
+  .chip { height: 78px; }
+  .meta { padding: 8px 10px; background: var(--surface); border-top: 1px solid var(--border); }
+  .name { font-family: var(--font-display); font-size: 15px; letter-spacing: 1px; color: var(--white); text-transform: uppercase; }
+  .hex { font-family: var(--font-mono); font-size: 10.5px; color: var(--muted); margin-top: 2px; }
+</style>
+</head>
+<body>
+  <div class="grid">
+    <div class="sw"><div class="chip" style="background:#0b0a09"></div><div class="meta"><div class="name">bg</div><div class="hex">#0b0a09 · page</div></div></div>
+    <div class="sw"><div class="chip" style="background:#110f0c"></div><div class="meta"><div class="name">bg2</div><div class="hex">#110f0c · wells</div></div></div>
+    <div class="sw"><div class="chip" style="background:#161310"></div><div class="meta"><div class="name">surface</div><div class="hex">#161310 · panels</div></div></div>
+    <div class="sw"><div class="chip" style="background:#1c1813"></div><div class="meta"><div class="name">card</div><div class="hex">#1c1813 · cards</div></div></div>
+  </div>
+  <p class="cap" style="margin-top:14px">Warm black — never a cool or purple dark. Pages use a vertical <b>bg → bg2</b> gradient.</p>
+</body>
+</html>

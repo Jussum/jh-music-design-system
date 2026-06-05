@@ -1,0 +1,27 @@
+<!-- @dsCard group="Type" subtitle="Semantic type scale" width="700" height="300" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400&family=Bebas+Neue&family=DM+Sans:wght@300;400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<style>
+  .scale { display: flex; flex-direction: column; gap: 13px; }
+  .line { display: flex; align-items: baseline; gap: 16px; border-bottom: 1px solid var(--border); padding-bottom: 12px; }
+  .line:last-child { border-bottom: none; }
+  .tag { font-family: var(--font-mono); font-size: 10.5px; color: var(--muted); width: 130px; flex-shrink: 0; }
+  .h1 { font-family: var(--font-display); font-size: 34px; letter-spacing: 2px; text-transform: uppercase; color: var(--white); line-height: 1; }
+  .h2 { font-family: var(--font-display); font-size: 18px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--white); }
+  .lbl { font-family: var(--font-body); font-weight: 500; font-size: 11px; letter-spacing: 1.4px; text-transform: uppercase; color: var(--muted); }
+  .bd { font-family: var(--font-body); font-weight: 300; font-size: 16px; color: var(--text); }
+</style>
+</head>
+<body>
+  <div class="scale">
+    <div class="line"><span class="tag">h1 · Bebas 2.1rem</span><span class="h1">Section title</span></div>
+    <div class="line"><span class="tag">h2 · Bebas 1.05rem</span><span class="h2">Card title</span></div>
+    <div class="line"><span class="tag">label · DM 0.68rem</span><span class="lbl">Field label</span></div>
+    <div class="line"><span class="tag">body · DM 1rem/300</span><span class="bd">The quick brown fox jumps over.</span></div>
+  </div>
+</body>
+</html>

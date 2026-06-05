@@ -1,0 +1,25 @@
+<!-- @dsCard group="Spacing" subtitle="Corner radii tokens" width="700" height="180" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<style>
+  .grid { display: flex; gap: 18px; align-items: flex-end; }
+  .item { text-align: center; }
+  .box { width: 110px; height: 76px; background: var(--card); border: 1px solid var(--border2); }
+  .pillbox { width: 110px; height: 38px; background: var(--gold-dk); border: 1px solid var(--gold-d); }
+  .lbl { font-family: var(--font-display); font-size: 14px; letter-spacing: 1px; color: var(--white); text-transform: uppercase; margin-top: 8px; }
+  .val { font-family: var(--font-mono); font-size: 10.5px; color: var(--muted); }
+</style>
+</head>
+<body>
+  <div class="grid">
+    <div class="item"><div class="box" style="border-radius:10px"></div><div class="lbl">--r</div><div class="val">10px · cards</div></div>
+    <div class="item"><div class="box" style="border-radius:7px"></div><div class="lbl">--r2</div><div class="val">7px · buttons</div></div>
+    <div class="item"><div class="pillbox" style="border-radius:20px"></div><div class="lbl">--r-pill</div><div class="val">20px · pills</div></div>
+  </div>
+  <p class="cap" style="margin-top:16px">Restrained, consistent rounding. Cards 10px, controls 7px, pills/chips fully rounded.</p>
+</body>
+</html>

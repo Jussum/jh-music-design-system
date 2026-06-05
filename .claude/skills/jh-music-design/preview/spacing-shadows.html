@@ -1,0 +1,26 @@
+<!-- @dsCard group="Spacing" subtitle="Shadow & glow elevation" width="700" height="200" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<style>
+  .grid { display: flex; gap: 26px; align-items: flex-end; padding: 6px 4px 14px; }
+  .item { text-align: center; }
+  .box { width: 120px; height: 72px; background: var(--card); border: 1px solid var(--border); border-radius: var(--r); }
+  .num { width: 48px; height: 48px; border-radius: 50%; background: var(--gold); margin: 0 auto; }
+  .btn { width: 120px; height: 44px; background: var(--gold); border-radius: var(--r2); }
+  .lbl { font-family: var(--font-mono); font-size: 10.5px; color: var(--muted); margin-top: 10px; }
+  .lbl b { color: var(--text); font-weight: 500; }
+</style>
+</head>
+<body>
+  <div class="grid">
+    <div class="item"><div class="box" style="box-shadow:0 4px 24px rgba(0,0,0,.55)"></div><div class="lbl"><b>card</b><br>0 4 24 / .55 blk</div></div>
+    <div class="item"><div class="btn" style="box-shadow:0 3px 14px rgba(215,92,10,.22)"></div><div class="lbl"><b>button</b><br>0 3 14 / .22 org</div></div>
+    <div class="item"><div class="num" style="box-shadow:0 2px 8px rgba(215,92,10,.3)"></div><div class="lbl"><b>card-num</b><br>0 2 8 / .3 org</div></div>
+  </div>
+  <p class="cap">Cards drop a deep black shadow for depth on warm-black; accent elements glow with a soft <b>orange</b> shadow.</p>
+</body>
+</html>

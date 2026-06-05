@@ -1,0 +1,29 @@
+<!-- @dsCard group="Components" subtitle="Inputs, selects, file drop" width="700" height="240" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<style>
+  .lbl { font-family: var(--font-body); font-weight: 500; font-size: .68rem; color: var(--muted); text-transform: uppercase; letter-spacing: 1.4px; margin-bottom: 6px; }
+  .field { background: var(--surface); border: 1px solid var(--border); color: var(--white); padding: 10px 13px; border-radius: var(--r2); font-family: var(--font-mono); font-size: .95rem; width: 100%; }
+  .field.focus { border-color: var(--gold-d); }
+  .field.txt { font-family: var(--font-body); }
+  .ph { color: var(--muted); opacity: .6; }
+  .select { display: flex; justify-content: space-between; align-items: center; }
+  .select::after { content: "▾"; color: var(--muted); }
+  .file { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; background: var(--surface); border: 1px dashed var(--border2); border-radius: var(--r2); color: var(--muted); font-family: var(--font-body); font-size: .88rem; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+</style>
+</head>
+<body>
+  <div class="grid2">
+    <div><div class="lbl">Teksti (focus)</div><div class="field txt focus">Eppu Normaali</div></div>
+    <div><div class="lbl">Teksti</div><div class="field txt"><span class="ph">Biisin nimi…</span></div></div>
+    <div><div class="lbl">Malli</div><div class="field select">whisper-base · ~150 MB</div></div>
+    <div><div class="lbl">Tiedosto</div><div class="file">📁 Valitse mp3 / wav / m4a</div></div>
+  </div>
+  <p class="cap" style="margin-top:14px">Inputs on <b>surface</b> with a hairline border; mono by default. Focus → <b>gold-d</b> border, no outline. File pickers use a dashed border.</p>
+</body>
+</html>

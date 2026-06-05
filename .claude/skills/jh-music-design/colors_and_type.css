@@ -1,0 +1,118 @@
+/* ══════════════════════════════════════════════════════════════
+   JH MUSIC — DESIGN TOKENS
+   Balanced-warm-black backgrounds · single burnt-orange accent · editorial type
+   Canonical source: jh-design-system/canonical/Lyriikka-transkriboija.html
+   ──────────────────────────────────────────────────────────────
+   Fonts are all Google Fonts. Load this <link> before the CSS:
+   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Bebas+Neue&family=DM+Sans:wght@300;400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+   ══════════════════════════════════════════════════════════════ */
+
+:root {
+  /* ── Backgrounds — balanced warm black (kept warm, not brown) ─ */
+  --bg:        #0b0a09;   /* page base */
+  --bg2:       #110f0c;   /* gradient end, inset wells, output */
+  --surface:   #161310;   /* panels, headers, inputs */
+  --card:      #1c1813;   /* cards, tab strips */
+
+  /* ── Borders ───────────────────────────────────────────────── */
+  --border:    #2a261e;   /* default hairline */
+  --border2:   #332e23;   /* slightly stronger / interactive */
+
+  /* ── Accent — single burnt orange, from the logo squircle.
+     The old gold #c9a84c is RETIRED; never reintroduce it. ───── */
+  --gold:      #D75C0A;   /* primary accent */
+  --gold-l:    #F5721E;   /* lighter accent / hover text */
+  --gold-dim:  rgba(215,92,10,0.13); /* tints, glows, active wells */
+  --gold-d:    #8A3D08;   /* hover borders */
+  --gold-dk:   #3A1A05;   /* version-pill / chip background */
+
+  /* ── Text ──────────────────────────────────────────────────── */
+  --text:      #c4c1b8;   /* body */
+  --white:     #f0ede8;   /* headings, emphasis (warm white) */
+  --muted:     #6e6c65;   /* labels, captions, footnotes */
+
+  /* ── Semantic status ───────────────────────────────────────── */
+  --red:       #8b1a1a;
+  --red-br:    #c0392b;   /* recording / danger button */
+  --danger:    #e05050;
+  --success:   #4caf82;
+
+  /* ── Radii ─────────────────────────────────────────────────── */
+  --r:         10px;      /* cards, tab strips, panels */
+  --r2:        7px;       /* buttons, inputs, inner wells */
+  --r-pill:    20px;      /* version pill, chips */
+
+  /* ── Elevation ─────────────────────────────────────────────── */
+  --shadow-card:  0 4px 24px rgba(0,0,0,.55);
+  --shadow-btn:   0 3px 14px rgba(215,92,10,.22);
+  --shadow-btn-h: 0 5px 18px rgba(215,92,10,.32);
+  --shadow-num:   0 2px 8px rgba(215,92,10,.30);
+
+  /* ── Type families ─────────────────────────────────────────── */
+  --font-display: 'Bebas Neue', sans-serif;                       /* titles, buttons, tabs, labels */
+  --font-body:    'DM Sans', -apple-system, 'Segoe UI', sans-serif;/* paragraphs, UI text */
+  --font-mono:    'IBM Plex Mono', ui-monospace, monospace;       /* pills, inputs, technical values */
+  --font-serif:   'Cormorant Garamond', Georgia, serif;           /* footer signature, editorial accents */
+
+  /* ── Base sizing ───────────────────────────────────────────── */
+  --fs: 16px;
+}
+
+/* ══════════════════════════════════════════════════════════════
+   SEMANTIC TYPE ROLES
+   Apply these classes (or copy the rules) for consistent type.
+   Bebas Neue is ALL-CAPS by nature — always pair with letter-spacing.
+   ══════════════════════════════════════════════════════════════ */
+
+.jh-h1 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 2.1rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  line-height: 1;
+  color: var(--white);
+}
+.jh-h1 .accent { color: var(--gold); }
+
+.jh-h2 {                       /* card titles */
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 1.05rem;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--white);
+}
+
+.jh-label {                    /* field labels, eyebrows */
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 0.68rem;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.jh-body {
+  font-family: var(--font-body);
+  font-weight: 300;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text);
+}
+
+.jh-mono {                     /* technical values, version pills */
+  font-family: var(--font-mono);
+  font-weight: 500;
+  font-size: 0.9rem;
+  color: var(--text);
+}
+
+.jh-footer {                   /* editorial signature line */
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 0.85rem;
+  letter-spacing: 0.5px;
+  color: var(--muted);
+}
+.jh-footer .gold { color: var(--gold); font-style: normal; }

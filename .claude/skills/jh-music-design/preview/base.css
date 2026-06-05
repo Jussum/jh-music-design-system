@@ -1,0 +1,18 @@
+/* Shared base for Design System preview cards (~700px wide).
+   Each card links this + colors_and_type.css + Google Fonts. */
+@import url("../colors_and_type.css");
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: var(--bg); }
+body {
+  font-family: var(--font-body);
+  color: var(--text);
+  padding: 22px 24px;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* tiny helper layout primitives reused across cards */
+.row  { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+.col  { display: flex; flex-direction: column; gap: 12px; }
+.cap  { font-family: var(--font-mono); font-size: 11px; color: var(--muted); letter-spacing: .3px; }
+.cap b { color: var(--text); font-weight: 500; }

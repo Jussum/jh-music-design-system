@@ -1,0 +1,30 @@
+<!-- @dsCard group="Components" subtitle="Tabs & toggle pills" width="700" height="160" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<style>
+  .tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; background: var(--card); border: 1px solid var(--border); border-radius: var(--r); padding: 6px; }
+  .tab { padding: 12px 8px; background: transparent; border: 1px solid transparent; border-radius: var(--r2); color: var(--muted); font-family: var(--font-display); font-size: .95rem; letter-spacing: 1.5px; text-transform: uppercase; text-align: center; }
+  .tab.hover { color: var(--text); border-color: var(--gold-d); }
+  .tab.active { background: var(--gold); color: var(--bg); box-shadow: 0 2px 10px rgba(215,92,10,.24); }
+  .toggle { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; }
+  .eng { padding: 12px 10px; background: var(--surface); border: 1px solid var(--border2); border-radius: var(--r2); color: var(--muted); font-family: var(--font-display); font-size: .95rem; letter-spacing: 1.2px; text-transform: uppercase; text-align: center; }
+  .eng.active { background: var(--gold); color: var(--bg); border-color: var(--gold); }
+</style>
+</head>
+<body>
+  <div class="tabs">
+    <div class="tab active">1 · Mikki</div>
+    <div class="tab hover">2 · Hae sanat</div>
+    <div class="tab">3 · Äänitiedosto</div>
+  </div>
+  <div class="toggle">
+    <div class="eng active">Selaimen Whisper · ilmainen</div>
+    <div class="eng">OpenAI API · tarkempi</div>
+  </div>
+  <p class="cap" style="margin-top:13px">Tabs &amp; segmented toggles share the button treatment — active = solid orange, hover = orange-d border.</p>
+</body>
+</html>

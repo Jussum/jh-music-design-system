@@ -1,0 +1,44 @@
+<!-- @dsCard group="Brand" subtitle="Three lockups + usage rules" width="700" height="240" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<style>
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .lock { display: flex; flex-direction: column; gap: 9px; }
+  .tile { aspect-ratio: 1; border-radius: 22%; overflow: hidden; border: 1px solid var(--border); }
+  .tile img { width: 100%; height: 100%; display: block; object-fit: cover; }
+  .name { font-family: var(--font-display); font-size: .98rem; letter-spacing: 1px; text-transform: uppercase; color: var(--white); }
+  .use { font-family: var(--font-body); font-weight: 300; font-size: .76rem; color: var(--muted); line-height: 1.45; }
+  .use b { color: var(--text); font-weight: 500; }
+  .foot { margin-top: 16px; display: flex; gap: 22px; flex-wrap: wrap; }
+  .foot .cap { line-height: 1.5; }
+</style>
+</head>
+<body>
+  <div class="grid">
+    <div class="lock">
+      <div class="tile" style="background:#0b0a09"><img src="../assets/logo-orange-on-black.png" alt="Orange on black"></div>
+      <div class="name">Orange / Black</div>
+      <p class="use"><b>UI & tools.</b> Beside titles in dark interfaces, headers, app chrome.</p>
+    </div>
+    <div class="lock">
+      <div class="tile" style="background:#D75C0A"><img src="../assets/logo-black-on-orange.png" alt="Black on orange"></div>
+      <div class="name">Black / Orange</div>
+      <p class="use"><b>Primary stamp.</b> App icon, favicon, brand blocks, stickers. The hero.</p>
+    </div>
+    <div class="lock">
+      <div class="tile" style="background:#0b0a09"><img src="../assets/logo-white-on-black.png" alt="White on black"></div>
+      <div class="name">White / Black</div>
+      <p class="use"><b>Mono & safe.</b> Print, engraving, tiny sizes, watermark, uncontrolled bg.</p>
+    </div>
+  </div>
+  <div class="foot">
+    <p class="cap"><b>Clear space</b> ≥ 25% of mark height on all sides</p>
+    <p class="cap"><b>Min size</b> 32px (use simplified mark below that)</p>
+    <p class="cap"><b>Never</b> recolor · stretch · add effects</p>
+  </div>
+</body>
+</html>

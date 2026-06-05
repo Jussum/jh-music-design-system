@@ -1,0 +1,27 @@
+<!-- @dsCard group="Components" subtitle="Status banners & progress" width="700" height="220" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<style>
+  .status { font-family: var(--font-body); font-size: .82rem; padding: 10px 14px; background: var(--bg2); border-left: 3px solid var(--muted); border-radius: var(--r2); color: var(--muted); }
+  .status.info { border-left-color: var(--gold); color: var(--gold-l); }
+  .status.ok { border-left-color: var(--success); color: var(--success); }
+  .status.err { border-left-color: var(--danger); color: var(--danger); }
+  .status.rec { border-left-color: var(--red-br); color: var(--red-br); }
+  .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--red-br); margin-right: 8px; vertical-align: middle; }
+  .stack { display: flex; flex-direction: column; gap: 8px; }
+</style>
+</head>
+<body>
+  <div class="stack">
+    <div class="status info">Valmis. Paina nauhoitus ja soita biisi kaiuttimista.</div>
+    <div class="status rec"><span class="dot"></span>Nauhoittaa… paina pysäytä kun valmis.</div>
+    <div class="status ok">✓ Valmis! (OpenAI whisper-1)</div>
+    <div class="status err">✗ API-avain virheellinen tai vanhentunut (401).</div>
+  </div>
+  <p class="cap" style="margin-top:13px">Status banners: a left accent bar carries the meaning. Default muted; <b>info</b> orange, <b>ok</b> green, <b>err</b> red, <b>rec</b> pulses.</p>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!-- @dsCard group="Brand" subtitle="Dual-logo sticky header" width="700" height="160" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<style>
+  body { padding: 0; }
+  header { background: linear-gradient(180deg, var(--surface) 0%, var(--bg2) 100%); border-bottom: 1px solid var(--border); padding: 14px 22px 16px; display: flex; align-items: center; gap: 16px; }
+  .logo-wrap img { height: 52px; width: auto; display: block; border-radius: 6px; }
+  .htxt { flex: 1; }
+  .htxt h1 { font-family: var(--font-display); font-weight: 400; font-size: 2.1rem; letter-spacing: 2px; text-transform: uppercase; line-height: 1; color: var(--white); }
+  .htxt h1 .accent { color: var(--gold); }
+  .sub { font-family: var(--font-body); font-size: .7rem; font-weight: 300; color: var(--muted); letter-spacing: .8px; margin-top: 6px; display: flex; align-items: center; gap: 10px; }
+  .version-pill { font-family: var(--font-mono); font-weight: 500; font-size: .62rem; color: var(--gold); background: var(--gold-dk); border: 1px solid var(--gold-d); border-radius: var(--r-pill); padding: 2px 8px; letter-spacing: .5px; }
+  .logo-right { margin-left: auto; }
+  .logo-right img { height: 46px; width: auto; display: block; opacity: .88; }
+  .note { padding: 16px 22px; }
+</style>
+</head>
+<body>
+  <header>
+    <div class="logo-wrap"><img src="../assets/logo-mark.png" alt="JH Music"></div>
+    <div class="htxt">
+      <h1><span class="accent">JH</span> Lyriikka-transkriboija</h1>
+      <div class="sub"><span class="version-pill">versio 2.0</span><span>© JH Music 2026</span></div>
+    </div>
+    <div class="logo-right"><img src="../assets/wordmark-orange.png" alt="Juhani Hakopuro"></div>
+  </header>
+  <div class="note"><p class="cap"><b>Left</b> = orange wolf mark · <b>centre</b> = Bebas title with orange <span style="color:var(--gold)">JH</span> + version pill + © line · <b>right</b> = signature wordmark. Sticky, gradient surface→bg2, 1px bottom rule, backdrop blur.</p></div>
+</body>
+</html>
