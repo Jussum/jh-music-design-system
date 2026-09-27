@@ -220,7 +220,7 @@ function App() {
 
   return (
     <React.Fragment>
-      <ToolHeader accent="JH" title="Lyriikka-transkriboija" version="versio 2.0" />
+      <ToolHeader accent="JH" title="Lyriikka-transkriboija" version="v2.1" />
       <main>
         <EngineToggle engine={engine} onChange={setEngine} />
         <Tabs tabs={tabs} active={tab} onChange={setTab} />
@@ -228,11 +228,7 @@ function App() {
         {tab === "search" && <SearchTab toast={showToast} />}
         {tab === "file" && <FileTab />}
       </main>
-      <footer>
-        JH Lyriikka-transkriboija &nbsp;·&nbsp; versio 2.0 &nbsp;·&nbsp;
-        <a href="https://hakopuro.com" target="_blank" rel="noreferrer">hakopuro.com</a> &nbsp;·&nbsp;
-        JH Music Production &nbsp;·&nbsp; 2025–2026
-      </footer>
+      <ToolFooter />
       <div className={"toast" + (toast ? " show ok" : "")}>{toast}</div>
     </React.Fragment>
   );

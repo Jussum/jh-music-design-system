@@ -6,7 +6,7 @@
 const { useState, useEffect, useRef } = React;
 
 /* ── Dual-logo sticky header ─────────────────────────────────── */
-function ToolHeader({ accent, title, version, copyright = "© JH Music 2026" }) {
+function ToolHeader({ accent, title, version }) {
   return (
     <header className="hdr">
       <div className="hdr-mark"><img src="../../assets/logo-mark.png" alt="JH Music" /></div>
@@ -14,11 +14,17 @@ function ToolHeader({ accent, title, version, copyright = "© JH Music 2026" }) 
         <h1><span className="accent">{accent}</span> {title}</h1>
         <div className="hdr-sub">
           {version && <span className="version-pill">{version}</span>}
-          <span>{copyright}</span>
         </div>
       </div>
       <div className="hdr-right"><img src="../../assets/wordmark-orange.png" alt="Juhani Hakopuro" /></div>
     </header>
+  );
+}
+
+/* ── Brand footer: identical in every tool ─────────────────── */
+function ToolFooter() {
+  return (
+    <footer><span className="gold">JH Music</span> — Juhani Hakopuro · Lilla Edet · 2026</footer>
   );
 }
 
@@ -88,4 +94,4 @@ function EngineToggle({ engine, onChange }) {
   );
 }
 
-Object.assign(window, { ToolHeader, Tabs, Card, Status, Label, Output, EngineToggle });
+Object.assign(window, { ToolHeader, ToolFooter, Tabs, Card, Status, Label, Output, EngineToggle });

@@ -24,7 +24,7 @@
   --gold-l:    #F5721E;   /* lighter accent / hover text */
   --gold-dim:  rgba(215,92,10,0.13); /* tints, glows, active wells */
   --gold-d:    #8A3D08;   /* hover borders */
-  --gold-dk:   #3A1A05;   /* version-pill / chip background */
+  --gold-dk:   #3A1A05;   /* chip background (NOT the version pill: that is transparent) */
 
   /* ── Text ──────────────────────────────────────────────────── */
   --text:      #c4c1b8;   /* body */

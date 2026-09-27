@@ -1,6 +1,6 @@
 # JH Music — Design System
 
-The visual design system for **JH Music**, the studio-tools brand of Finnish musician and producer **Juhani "JH" Hakopuro** (Göteborg / Finland · [hakopuro.com](https://hakopuro.com)). JH Music ships a family of small, single-purpose, browser-based tools for musicians — lyric transcription, chord transposing, karaoke, audio conversion, tape emulation, instrument inventory — all sharing one tightly-disciplined look: **warm-black backgrounds, a single orange accent (`#D75C0A`), and an editorial Bebas / DM Sans / IBM Plex Mono / Cormorant type pairing.**
+The visual design system for **JH Music**, the studio-tools brand of Finnish musician and producer **Juhani "JH" Hakopuro** (Lilla Edet / Finland · [hakopuro.com](https://hakopuro.com)). JH Music ships a family of small, single-purpose, browser-based tools for musicians — lyric transcription, chord transposing, karaoke, audio conversion, tape emulation, instrument inventory — all sharing one tightly-disciplined look: **warm-black backgrounds, a single orange accent (`#D75C0A`), and an editorial Bebas / DM Sans / IBM Plex Mono / Cormorant type pairing.**
 
 This project packages that language as a reusable design system so any agent or collaborator can produce on-brand JH Music interfaces, mockups and assets.
 
@@ -54,7 +54,8 @@ How JH Music writes copy:
 - **Tone:** **Plain, candid, practical, reassuring.** It explains trade-offs honestly rather than selling. Example: it warns *"OpenAI ja Anthropic ovat eri firmoja"* (OpenAI and Anthropic are different companies) so you don't paste the wrong API key, and reassures *"tallentuu vain tähän selaimeen"* (stored only in this browser). Hints anticipate real problems — Brave Shields, ad-blockers, pop-up blockers, file-size limits — and tell you exactly how to fix them.
 - **Casing:** **Display text is UPPERCASE** because Bebas Neue is an all-caps face — titles, buttons, tabs, labels all render caps with generous letter-spacing. Body copy and hints are normal sentence case. Field labels are small uppercase eyebrows.
 - **Numbers & specifics:** Concrete and honest — *"~150 MB · tasapaino"*, *"n. $0.006 / minuutti (3-min biisi = ~0.02 USD)"*, *"yli 15 700 suomalaista biisiä"*. Real figures, never vague marketing rounding.
-- **Versioning:** A mono **version pill** (*"versio 2.0"*) sits beside a *"© JH Music 2026"* mark. Footer carries *"JH Music Production · 2025–2026"* and links to `hakopuro.com`.
+- **Versioning:** A two-tone mono **version pill** under the title, written *"v2.1"*: the *v* in orange (smaller), the number in bold white, a thin dark-orange (`--gold-d`) border and a **transparent background** (the header shows through, no brown fill). There is **no "© JH Music" mark in the header**; the brand lives only in the footer.
+- **Footer:** identical in every tool: *"**JH Music** — Juhani Hakopuro · Lilla Edet · 2026"*, Cormorant italic in muted, with "JH Music" in orange and upright. Functional status rows may sit beside it, but the brand line itself never varies.
 - **Emoji:** **Yes, sparingly and functionally** — as category/section markers only (🇫🇮 Finnish sites, 🌍 international, 🎸 chords, 📺 aids, ⚡ direct search, ✓/✗ for success/error). Never decorative, never in body prose.
 - **Vibe:** A trustworthy indie tool made by a working musician. Generous with help text, allergic to hype.
 
@@ -77,7 +78,7 @@ How JH Music writes copy:
 - **Transparency & blur:** Sparingly. The sticky header uses `backdrop-filter: blur(16px)`. `--gold-dim` (13% orange) tints active wells and hover fills. Otherwise surfaces are opaque.
 - **Progress / feedback:** A 6px track (`--bg2`, hairline border) with an orange `gold-d → gold` gradient bar. Status banners use a left accent rule colored by state (info orange, ok green, err red, recording red).
 - **Imagery vibe:** **Warm, low-key, analogue** — amber studio light, deep shadows, real gear and hands on keys. Naturally matches the warm-black + orange palette; no cool tones, no stock-photo gloss.
-- **Layout rules:** Sticky blurred header with a **dual logo** (mark on the left, jh signature on the right), centered single-column main (~820px), understated centered serif footer. Mobile collapses tab grids to one column and shrinks the logos.
+- **Layout rules:** Sticky blurred header with a **dual logo** (mark on the left at 72px, jh signature on the right at 84px; header padding 8px vertical; mobile 48 / 52px), centered single-column main (~820px), understated centered serif footer. Mobile collapses tab grids to one column and shrinks the logos.
 
 ---
 
@@ -103,4 +104,4 @@ JH Music has **no icon font and no SVG icon set.** Icons are **Unicode glyphs an
 
 **Don't** — use the retired gold `#c9a84c` or any cool/purple dark · add a second accent hue · put imagery, gradients or textures behind UI · pull in an icon-font library · use decorative animation · write in marketing-speak or corporate "we".
 
-*JH Music · Juhani Hakopuro · Göteborg · 2025–2026*
+*JH Music · Juhani Hakopuro · Lilla Edet · 2026*
